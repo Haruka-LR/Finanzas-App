@@ -5,7 +5,10 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "nodemon server.js"
+    "dev": "nodemon server.js",
+    "importar:legacy": "node scripts/importar_catalogos_legacy.js",
+    "importar:legacy:dry": "node scripts/importar_catalogos_legacy.js --dry-run",
+    "importar:legacy:verbose": "node scripts/importar_catalogos_legacy.js --dry-run --verbose"
   },
   "dependencies": {
     "cors": "^2.8.5",
