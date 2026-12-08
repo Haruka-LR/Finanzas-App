@@ -14,6 +14,7 @@ import com.example.finanzasapp.ui.categories.CategoriesScreen
 import com.example.finanzasapp.ui.home.HomeScreen
 import com.example.finanzasapp.ui.home.HomeViewModel
 import com.example.finanzasapp.ui.home.HomeViewModelFactory
+import com.example.finanzasapp.ui.multimedia.MultimediaScreen
 import com.example.finanzasapp.ui.statistics.StatisticsScreen
 
 @Composable
@@ -52,6 +53,10 @@ fun NavGraph(
 
         composable(Screen.Budgets.route) {
             BudgetsScreen()
+        }
+
+        composable(Screen.Multimedia.route) {
+            MultimediaScreen()
         }
     }
 }

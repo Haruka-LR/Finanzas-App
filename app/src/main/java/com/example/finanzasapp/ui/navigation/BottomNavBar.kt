@@ -7,6 +7,7 @@ import androidx.compose.material.icons.filled.AccountBalanceWallet
 import androidx.compose.material.icons.filled.BarChart
 import androidx.compose.material.icons.filled.Category
 import androidx.compose.material.icons.filled.Home
+import androidx.compose.material.icons.filled.PermMedia
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -27,7 +28,8 @@ fun BottomNavBar(navController: NavController, currentRoute: String?) {
         Triple(Screen.Home, "Inicio", Icons.Filled.Home),
         Triple(Screen.Statistics, "Métricas", Icons.Filled.BarChart),
         Triple(Screen.Categories, "Categorías", Icons.Filled.Category),
-        Triple(Screen.Budgets, "Presupuestos", Icons.Filled.AccountBalanceWallet)
+        Triple(Screen.Budgets, "Presupuestos", Icons.Filled.AccountBalanceWallet),
+        Triple(Screen.Multimedia, "Multimedia", Icons.Filled.PermMedia)
     )
 
     NavigationBar(
